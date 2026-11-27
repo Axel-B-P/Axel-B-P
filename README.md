@@ -1,6 +1,6 @@
 <!-- Crear un repo PÚBLICO llamado exactamente igual a tu usuario: Axel-B-P/Axel-B-P, y pegar esto en su README.md -->
 
-# 👋 Hola, soy Axel Bedogni Paz
+# Hola, soy Axel Bedogni Paz
 
 ### Desarrollador Full Stack Jr. · Estudiante de Ingeniería de Software · Córdoba, Argentina 🇦🇷
 
