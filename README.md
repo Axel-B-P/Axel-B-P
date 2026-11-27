@@ -7,7 +7,7 @@
 Construyo aplicaciones web completas y automatizo procesos repetitivos. Me interesa el desarrollo con arquitectura clara, buena interfaz y datos bien modelados.
 
 [![Portafolio](https://img.shields.io/badge/Portafolio-visitar-4f46e5?style=for-the-badge&logo=vercel&logoColor=white)](https://TU-PORTAFOLIO)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-conectar-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/TU-USUARIO)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-conectar-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/axel-bedogni-paz-065274334/)
 [![Gmail](https://img.shields.io/badge/Email-contacto-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:axel.bedogni.paz@gmail.com)
 
 ## 🛠️ Stack
