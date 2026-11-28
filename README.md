@@ -10,7 +10,7 @@ Construyo aplicaciones web completas y automatizo procesos repetitivos. Me inter
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-conectar-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/axel-bedogni-paz-065274334/)
 [![Gmail](https://img.shields.io/badge/Email-contacto-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:axel.bedogni.paz@gmail.com)
 
-## 🛠️ Stack
+##  Stack
 ![React](https://img.shields.io/badge/React-20232a?style=flat&logo=react&logoColor=61dafb)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=flat&logo=typescript&logoColor=white)
 ![Tailwind](https://img.shields.io/badge/Tailwind-0f172a?style=flat&logo=tailwindcss&logoColor=38bdf8)
@@ -20,7 +20,7 @@ Construyo aplicaciones web completas y automatizo procesos repetitivos. Me inter
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088ff?style=flat&logo=githubactions&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-f05032?style=flat&logo=git&logoColor=white)
 
-## 📌 Proyectos destacados
+##  Proyectos destacados
 - **[StudyTrack](https://github.com/Axel-B-P/studytrack)**: panel de seguimiento de estudio con login, gráficos, metas y rachas. [Demo](https://study-trackba.lovable.app)
 - **[StudyTrack Notifier](https://github.com/Axel-B-P/studytrack-notifier)**: automatización en Python + GitHub Actions que envía por mail resúmenes semanales, recordatorios de inactividad y avisos de exámenes.
 
