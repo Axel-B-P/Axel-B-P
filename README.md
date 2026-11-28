@@ -21,7 +21,7 @@ Construyo aplicaciones web completas y automatizo procesos repetitivos. Me inter
 ![Git](https://img.shields.io/badge/Git-f05032?style=flat&logo=git&logoColor=white)
 
 ## 📌 Proyectos destacados
-- **[StudyTrack](https://github.com/Axel-B-P/studytrack)**: panel de seguimiento de estudio con login, gráficos, metas y rachas. [Demo](https://pixel-perfect-replay-25677.lovable.app)
+- **[StudyTrack](https://github.com/Axel-B-P/studytrack)**: panel de seguimiento de estudio con login, gráficos, metas y rachas. [Demo]https://study-trackba.lovable.app)
 - **[StudyTrack Notifier](https://github.com/Axel-B-P/studytrack-notifier)**: automatización en Python + GitHub Actions que envía por mail resúmenes semanales, recordatorios de inactividad y avisos de exámenes.
 
 ## 📫 Contacto
